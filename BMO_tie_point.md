@@ -1,0 +1,1 @@
+Copy a BMO (VLO) from Grafikeditor into clipboard and get a table with useful information about it's PAR_IN, PAR_DATA and PAR_OUT parameters.
