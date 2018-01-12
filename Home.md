@@ -1,10 +1,11 @@
 Welcome to the pyVisiToolkit wiki!
 
 # pyVisiToolkit applications
+## DMS_Controlfunction (=>NEW!):
+Python as external DMS controlfunction (Leitfunktion): evaluates given Python expressions when monitored DMS datapoints have changed, then writes results back into DMS.
+First program which uses the new in pyVisiToolkit implemented "ProMoS DMS JSON Data Exchange"(c); reading, writing and monitoring DMS datapoints via WebSocket. :-D
 ## BMO_tie_point
 Copy a BMO (VLO) from Grafikeditor into clipboard and get a table with useful information about it's PAR_IN, PAR_DATA and PAR_OUT parameters.
-## DMS_Controlfunction
-Python as external DMS controlfunction (Leitfunktion): evaluates given Python expressions when monitored DMS datapoints have changed, then writes results back into DMS.
 ## Generate_BMO_Link_Graph
 Exports a GV-file with all links between the BMOs of the currently active project. Needs "Graphviz" for rendering the network graph as SVG-file.
 ## DMS_Value_Changer
